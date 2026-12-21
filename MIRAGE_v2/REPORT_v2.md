@@ -3,7 +3,7 @@
 日期：2026-12-20  
 范围：修复 DPPO padding 泄漏、PPO/DPPO history 与 RNG、统一每 token 熵；重训 R1b/R2full/R3b/R4b；补 R2 奖励消融、CNN-Diffusion-PPO、R2full/R2Cnn 三种子、R3/R4 完整七档噪声评测；增加本地 Tkinter 权重与 A/B 偏好程序。
 
-> 本报告替代修复前的 `REPORT.md` 中与 R1/R2/R3/R4 有关的数值。旧 `REPORT.md`、旧 Word/PDF、旧 RL 检查点均保留作历史；它们不再作为修复后的主结果。本文数字来自 `results/`、`logs/` 的本地运行产物。
+> 这是 12 月 20 日的训练记录，实验数据见 results/，旧版检查点和日志未全部收录。12 月 21 日补充了正式发布说明。论文结论请以仓库中的 PDF 为准，软件操作见 [桌面版说明](desktop/README.md)。
 
 ## 1　P0 修复
 
@@ -83,26 +83,26 @@ R3b 最佳=最后=第 50 轮，验证 R 0.43491（初始 0.43304）；R4b 最佳
 
 连续 3 档（block）也已完成。R3b 在 block 上仍优于 R4b 的走向，但 R4b 的 hit 更高。完整结果在 `eval_dppo_full_summary.csv`。
 
-## 6　本地程序与偏好
+## 6　桌面程序与偏好
 
-- `app/mirage_app.py`：Tkinter 本地程序；模型下拉可选 C1、T1、R1b、R2full、R2A、R2Pc、R2Cnn、R3b、R4b。
-- 支持自定义简谱、显式 24 音长度限制、原谱/输入/当前/基础候选四行、BPM 45–200、试听、WAV/MIDI 导出。短于 24 音会报错，不静默截断；旧 `MelodyLab` 仍可处理《小星星》等短句。
-- 本地 A/B：同一输入 8 候选、随机左右、A/B/无偏好/跳过/撤销/重置、个性化开关；特征按训练集均值/标准差标准化，L2 Bradley-Terry 权重保存到 `app/preference_weights.json`，记录在 `app/preference_log.jsonl`，不收集姓名。
-- `app/models.json` 记录 9 个模型的真实 SHA-256、参数量、调度和归一化。
-- 测试：`app/mirage_app.py --selftest`、`tests/test_app_preference.py` 通过；`.bat` 可双击启动。
-- **没有重新构建新的 Windows EXE**：本环境没有 PyInstaller；旧 `MelodyLab.exe` 不含 MIRAGE 权重，不能当作新模型。程序目前是本地 Python 源码 + `.bat`，这是明确的交付阻塞/缺口。偏好功能是本地 A/B/权重保存，不是更新生成网络的 RLHF；没有真人实验。
+12 月 20 日的研究原型仅处理 24 个起音，当时尚未打包。12 月 21 日发布的桌面版已支持可变长度输入。论文的民歌评测仍固定为 24 个起音。
+
+- 从仓库首页下载 Windows 离线版，解压后运行 MIRAGE.exe。独立研究附件中提供 desktop/studio.py、使用说明和九份推理权重。
+- Windows 版自检覆盖《小星星》、江苏民歌、2、14、24、40 个起音的输入、偏好重载及撤销，以及 WAV、MIDI、MusicXML 导出。
+- A/B 反馈只影响候选排序，不更新生成网络。记录保存在用户本机。没有开展真人听感实验。
+- 桌面端的基础候选按从左到右的顺序补音。论文使用预存的揭开顺序，核对论文数字请查 results/ 和随附的配对谱例。
 
 ## 7　图表与数据
 
 - 图：`figures/training_val_loss.svg`、`figures/rl_validation_t1.svg`、`figures/rl_validation_cnn.svg`、`figures/noise_hit_pct.svg`、`figures/noise_contour_pct.svg`。
 - 表：`results/reward_ablation.csv`、`results/model_cost.csv`、`results/seed_summary.csv`。
 - 逐 trial/逐曲：`results/eval_base_full_*`、`eval_rl_full_*`、`eval_dppo_full_*`；主端点配对：`results/eval_new_paired.json`。
-- 完整七档/连续缺口、每档 10 次的摘要：`eval_base_full_summary.csv`、`eval_rl_full_summary.csv`、`eval_dppo_full_summary.csv`、`eval_noise_full_summary.csv`。
+- 完整七档/连续缺口、每档 10 次的摘要：`eval_base_full_summary.csv`、`eval_rl_full_summary.csv`、`eval_dppo_full_summary.csv`。
 
 ## 8　限制
 
 1. 没有长序列；新模型固定 24 个起音。没有做独立外层 actor 的完整 DPPO；R3 是外层价值/优势加权的内层 PPO 适配。
-2. 没有新的 Windows EXE；旧 EXE 不包含新权重。
+2. 桌面端可处理不同长度的输入。自检只验证程序能否运行，不能据此推断模型对长旋律的重建质量。
 3. 没有真人偏好/听感实验；本地 A/B 是工具，合成工程测试不能当成听众数据。
 4. R1/R2/R3/R4 的旧 run 受 P0 影响，保留但不作为修复后结论；`R2b`/`R2B` 大小写冲突已改名并重跑。
 5. R2Cnn/R2full 的额外种子只测了 k=12/21 主端点，没有跑完整七档；主方法有完整七档和逐曲大表。R3/R4 只有一个训练种子。
