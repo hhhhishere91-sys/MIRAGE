@@ -1,0 +1,41 @@
+{
+  "seed": 2026,
+  "device": "auto",
+  "supervised": {
+    "epochs": 50,
+    "batch_size": 64,
+    "cnn_lr": 0.002,
+    "transformer_lr": 0.0005,
+    "power_lr": 1e-5,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "val_trials": [0, 1]
+  },
+  "ppo": {
+    "iterations": 40,
+    "rollout": 128,
+    "ks": [6, 12, 18, 21],
+    "clip": 0.2,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "value_coef": 0.5,
+    "entropy_coef": 0.01,
+    "kl_coef": 0.01,
+    "actor_lr": 1e-5,
+    "critic_lr": 1e-4,
+    "epochs": 2,
+    "minibatch": 256,
+    "grad_clip": 1.0,
+    "temperature": 1.0
+  },
+  "benchmark": {
+    "batches": 20,
+    "batch_size": 64
+  },
+  "smoke": {
+    "n_train": 32,
+    "n_val": 8,
+    "epochs": 2,
+    "ppo_iterations": 1
+  }
+}

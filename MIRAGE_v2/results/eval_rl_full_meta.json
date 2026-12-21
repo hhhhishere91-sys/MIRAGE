@@ -1,0 +1,95 @@
+{
+ "tag": "eval_rl_full",
+ "scope": "full",
+ "models": [
+  "R1b",
+  "R2A",
+  "R2Pc",
+  "R2full",
+  "R2Cnn"
+ ],
+ "tasks": [
+  [
+   3,
+   false
+  ],
+  [
+   6,
+   false
+  ],
+  [
+   9,
+   false
+  ],
+  [
+   12,
+   false
+  ],
+  [
+   15,
+   false
+  ],
+  [
+   18,
+   false
+  ],
+  [
+   21,
+   false
+  ],
+  [
+   6,
+   true
+  ],
+  [
+   12,
+   true
+  ],
+  [
+   18,
+   true
+  ]
+ ],
+ "fields": [
+  "hit",
+  "total",
+  "err",
+  "right",
+  "edges",
+  "pairs",
+  "both_right",
+  "repeat",
+  "ref_repeat"
+ ],
+ "specs": {
+  "R1b": {
+   "kind": "policy",
+   "path": "checkpoints/R1b_seed2026_best.pt",
+   "schedule": "steps1"
+  },
+  "R2A": {
+   "kind": "policy",
+   "path": "checkpoints/R2A_seed2026_best.pt",
+   "schedule": "steps3"
+  },
+  "R2Pc": {
+   "kind": "policy",
+   "path": "checkpoints/R2Pc_seed2026_best.pt",
+   "schedule": "steps3"
+  },
+  "R2full": {
+   "kind": "policy",
+   "path": "checkpoints/R2full_seed2026_best.pt",
+   "schedule": "steps3"
+  },
+  "R2Cnn": {
+   "kind": "policy",
+   "path": "checkpoints/R2Cnn_seed2026_best.pt",
+   "schedule": "steps3",
+   "cnn": true
+  }
+ },
+ "seconds": 7.877950599999167,
+ "rows": 500,
+ "summary_rows": 50
+}

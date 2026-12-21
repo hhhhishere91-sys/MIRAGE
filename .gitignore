@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.spec
+dist/
+build/
+choices.json
+~$*
+.env
+
+MelodyLab/data/samples.jsonl
+MelodyLab/jiangsu.zip

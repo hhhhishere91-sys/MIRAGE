@@ -1,0 +1,68 @@
+{
+ "note": "Synthetic pairwise choices from three preset feature profiles; not human listening data.",
+ "candidate_pool": {
+  "songs": 123,
+  "mean_unique": 9.886178861788618,
+  "min_unique": 2,
+  "max_unique": 16
+ },
+ "profiles": {
+  "smooth": {
+   "pairwise_accuracy": 95.33799533799534,
+   "pairwise_accuracy_std": 1.2286228812533804,
+   "best_of_n_uplift": 95.66700726602632,
+   "best_of_n_uplift_std": 4.188435783443118,
+   "top_1_true_best": 92.9539295392954,
+   "top_1_true_best_std": 3.1370831714878644,
+   "weight_cosine": 0.8852298923572807,
+   "selection_change_pct": 72.62872628726286,
+   "mean_feature_shift": [
+    0.032284670672793676,
+    -0.01838105337575115,
+    0.026982443737480852,
+    -0.003161698283649503,
+    -0.0004516711833784999,
+    -0.0054611152172127754
+   ]
+  },
+  "lively": {
+   "pairwise_accuracy": 89.13170163170163,
+   "pairwise_accuracy_std": 1.4492808992361148,
+   "best_of_n_uplift": 91.79162915430284,
+   "best_of_n_uplift_std": 1.2910390390893063,
+   "top_1_true_best": 81.5718157181572,
+   "top_1_true_best_std": 2.7636962133294194,
+   "weight_cosine": 0.7901149381191033,
+   "selection_change_pct": 89.97289972899729,
+   "mean_feature_shift": [
+    -0.050783551313774024,
+    0.011193590196771526,
+    -0.07211028632025453,
+    0.007678410117434506,
+    0.0036133694670280035,
+    -0.00789398045495606
+   ]
+  },
+  "balanced": {
+   "pairwise_accuracy": 86.45104895104895,
+   "pairwise_accuracy_std": 2.926255228849364,
+   "best_of_n_uplift": 82.44065731736046,
+   "best_of_n_uplift_std": 6.705248472251048,
+   "top_1_true_best": 72.62872628726288,
+   "top_1_true_best_std": 7.919587640218138,
+   "weight_cosine": 0.632150685413099,
+   "selection_change_pct": 73.71273712737127,
+   "mean_feature_shift": [
+    0.030163779898668548,
+    -0.012960999175209141,
+    0.018734535171438676,
+    0.0009033423667569995,
+    0.0009033423667570009,
+    -0.004526977087952697
+   ]
+  }
+ },
+ "reps": 3,
+ "fit_pairs_per_song": 10,
+ "eval_pairs_per_song": 10
+}

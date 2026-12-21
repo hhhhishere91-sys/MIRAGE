@@ -1,0 +1,100 @@
+{
+ "tag": "eval_dppo_full",
+ "scope": "full",
+ "models": [
+  "R3b_init",
+  "R3b_best",
+  "R3b_last",
+  "R4b_init",
+  "R4b_best",
+  "R4b_last"
+ ],
+ "tasks": [
+  [
+   3,
+   false
+  ],
+  [
+   6,
+   false
+  ],
+  [
+   9,
+   false
+  ],
+  [
+   12,
+   false
+  ],
+  [
+   15,
+   false
+  ],
+  [
+   18,
+   false
+  ],
+  [
+   21,
+   false
+  ],
+  [
+   6,
+   true
+  ],
+  [
+   12,
+   true
+  ],
+  [
+   18,
+   true
+  ]
+ ],
+ "fields": [
+  "hit",
+  "total",
+  "err",
+  "right",
+  "edges",
+  "pairs",
+  "both_right",
+  "repeat",
+  "ref_repeat"
+ ],
+ "specs": {
+  "R3b_init": {
+   "kind": "policy",
+   "path": "checkpoints/R3b_seed2026_init.pt",
+   "schedule": "r3"
+  },
+  "R3b_best": {
+   "kind": "policy",
+   "path": "checkpoints/R3b_seed2026_best.pt",
+   "schedule": "r3"
+  },
+  "R3b_last": {
+   "kind": "policy",
+   "path": "checkpoints/R3b_seed2026_last.pt",
+   "schedule": "r3"
+  },
+  "R4b_init": {
+   "kind": "policy",
+   "path": "checkpoints/R4b_seed2026_init.pt",
+   "schedule": "r4"
+  },
+  "R4b_best": {
+   "kind": "policy",
+   "path": "checkpoints/R4b_seed2026_best.pt",
+   "schedule": "r4"
+  },
+  "R4b_last": {
+   "kind": "policy",
+   "path": "checkpoints/R4b_seed2026_last.pt",
+   "schedule": "r4"
+  }
+ },
+ "seconds": 371.39184730000125,
+ "rows": 600,
+ "summary_rows": 60
+}

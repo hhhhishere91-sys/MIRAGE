@@ -1,0 +1,8 @@
+音乐与数学 第3题 第22组   |   MIRAGE 旋律的扰动与重建
+GitHub 公开仓库 https://github.com/hhhhishere91-sys/MIRAGE
+下载与阅读无需登录。复核表 6 前先按论文复核说明从原数据源构建样本。
+本研究附件供课程核验，论文正文单独提供。Windows 版另见公开仓库 downloads/MIRAGE-Windows.zip。
+先读 MIRAGE_v2/release/乐谱与音频/00-试听索引.txt。音频、MIDI 与 MusicXML 共用编号。
+表 6 和图 8 见论文复核说明.txt。训练记录见 MIRAGE_v2/RUNS.md，研究快照见 MIRAGE_v2/REPORT_v2.md。
+使用修复后的 R1b、R2full、R3b、R4b。快照涉及的历史文件并非全部随附，桌面功能以 MIRAGE_v2/desktop/README.md 为准。
+训练环境为 Python 3.10、NumPy 1.26.4、PyTorch 2.11.0。请在副本中操作，以免覆盖原始结果。未收录个人偏好记录。

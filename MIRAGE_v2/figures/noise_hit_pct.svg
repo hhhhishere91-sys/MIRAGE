@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="540" viewBox="0 0 940 540">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470.0" y="34" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="20" font-weight="bold" fill="#172C3D">七档随机缺口：缺音命中率</text>
+<line x1="92" y1="464.00" x2="908" y2="464.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="468.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">23.579</text>
+<line x1="92" y1="385.20" x2="908" y2="385.20" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="389.20" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">28.654</text>
+<line x1="92" y1="306.40" x2="908" y2="306.40" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="310.40" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">33.728</text>
+<line x1="92" y1="227.60" x2="908" y2="227.60" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="231.60" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">38.803</text>
+<line x1="92" y1="148.80" x2="908" y2="148.80" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="152.80" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">43.877</text>
+<line x1="92" y1="70.00" x2="908" y2="70.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="74.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">48.952</text>
+<line x1="92.00" y1="70" x2="92.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="92.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">3</text>
+<line x1="228.00" y1="70" x2="228.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="228.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">6</text>
+<line x1="364.00" y1="70" x2="364.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="364.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">9</text>
+<line x1="500.00" y1="70" x2="500.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="500.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">12</text>
+<line x1="636.00" y1="70" x2="636.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="636.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">15</text>
+<line x1="772.00" y1="70" x2="772.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="772.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">18</text>
+<line x1="908.00" y1="70" x2="908.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="908.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">21</text>
+<line x1="92" y1="464" x2="908" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<line x1="92" y1="70" x2="92" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<text x="470.0" y="518" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">masked notes k</text>
+<text x="22" y="270.0" text-anchor="middle" transform="rotate(-90 22 270.0)" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">hit %</text>
+<polyline points="92.00,70.00 228.00,108.82 364.00,174.36 500.00,221.11 636.00,279.05 772.00,367.01 908.00,464.00" fill="none" stroke="#1B4F72" stroke-width="2.4"/>
+<circle cx="92.00" cy="70.00" r="3.2" fill="#1B4F72"/>
+<circle cx="228.00" cy="108.82" r="3.2" fill="#1B4F72"/>
+<circle cx="364.00" cy="174.36" r="3.2" fill="#1B4F72"/>
+<circle cx="500.00" cy="221.11" r="3.2" fill="#1B4F72"/>
+<circle cx="636.00" cy="279.05" r="3.2" fill="#1B4F72"/>
+<circle cx="772.00" cy="367.01" r="3.2" fill="#1B4F72"/>
+<circle cx="908.00" cy="464.00" r="3.2" fill="#1B4F72"/>
+<polyline points="92.00,186.46 228.00,207.55 364.00,243.51 500.00,286.02 636.00,331.31 772.00,382.45 908.00,443.72" fill="none" stroke="#B03A2E" stroke-width="2.4"/>
+<circle cx="92.00" cy="186.46" r="3.2" fill="#B03A2E"/>
+<circle cx="228.00" cy="207.55" r="3.2" fill="#B03A2E"/>
+<circle cx="364.00" cy="243.51" r="3.2" fill="#B03A2E"/>
+<circle cx="500.00" cy="286.02" r="3.2" fill="#B03A2E"/>
+<circle cx="636.00" cy="331.31" r="3.2" fill="#B03A2E"/>
+<circle cx="772.00" cy="382.45" r="3.2" fill="#B03A2E"/>
+<circle cx="908.00" cy="443.72" r="3.2" fill="#B03A2E"/>
+<polyline points="92.00,186.05 228.00,202.74 364.00,243.79 500.00,283.31 636.00,327.73 772.00,379.18 908.00,444.08" fill="none" stroke="#117864" stroke-width="2.4"/>
+<circle cx="92.00" cy="186.05" r="3.2" fill="#117864"/>
+<circle cx="228.00" cy="202.74" r="3.2" fill="#117864"/>
+<circle cx="364.00" cy="243.79" r="3.2" fill="#117864"/>
+<circle cx="500.00" cy="283.31" r="3.2" fill="#117864"/>
+<circle cx="636.00" cy="327.73" r="3.2" fill="#117864"/>
+<circle cx="772.00" cy="379.18" r="3.2" fill="#117864"/>
+<circle cx="908.00" cy="444.08" r="3.2" fill="#117864"/>
+<polyline points="92.00,71.25 228.00,106.11 364.00,175.33 500.00,219.76 636.00,279.14 772.00,364.64 908.00,463.88" fill="none" stroke="#7D6608" stroke-width="2.4"/>
+<circle cx="92.00" cy="71.25" r="3.2" fill="#7D6608"/>
+<circle cx="228.00" cy="106.11" r="3.2" fill="#7D6608"/>
+<circle cx="364.00" cy="175.33" r="3.2" fill="#7D6608"/>
+<circle cx="500.00" cy="219.76" r="3.2" fill="#7D6608"/>
+<circle cx="636.00" cy="279.14" r="3.2" fill="#7D6608"/>
+<circle cx="772.00" cy="364.64" r="3.2" fill="#7D6608"/>
+<circle cx="908.00" cy="463.88" r="3.2" fill="#7D6608"/>
+<polyline points="92.00,183.96 228.00,201.70 364.00,236.84 500.00,286.13 636.00,328.06 772.00,380.85 908.00,442.17" fill="none" stroke="#6C3483" stroke-width="2.4"/>
+<circle cx="92.00" cy="183.96" r="3.2" fill="#6C3483"/>
+<circle cx="228.00" cy="201.70" r="3.2" fill="#6C3483"/>
+<circle cx="364.00" cy="236.84" r="3.2" fill="#6C3483"/>
+<circle cx="500.00" cy="286.13" r="3.2" fill="#6C3483"/>
+<circle cx="636.00" cy="328.06" r="3.2" fill="#6C3483"/>
+<circle cx="772.00" cy="380.85" r="3.2" fill="#6C3483"/>
+<circle cx="908.00" cy="442.17" r="3.2" fill="#6C3483"/>
+<polyline points="92.00,181.87 228.00,202.12 364.00,243.93 500.00,285.08 636.00,323.63 772.00,371.60 908.00,430.25" fill="none" stroke="#2E4053" stroke-width="2.4"/>
+<circle cx="92.00" cy="181.87" r="3.2" fill="#2E4053"/>
+<circle cx="228.00" cy="202.12" r="3.2" fill="#2E4053"/>
+<circle cx="364.00" cy="243.93" r="3.2" fill="#2E4053"/>
+<circle cx="500.00" cy="285.08" r="3.2" fill="#2E4053"/>
+<circle cx="636.00" cy="323.63" r="3.2" fill="#2E4053"/>
+<circle cx="772.00" cy="371.60" r="3.2" fill="#2E4053"/>
+<circle cx="908.00" cy="430.25" r="3.2" fill="#2E4053"/>
+<rect x="100" y="72" width="260" height="144" fill="#ffffff" fill-opacity="0.88" stroke="#D5DDD8"/>
+<line x1="106" y1="86" x2="132" y2="86" stroke="#1B4F72" stroke-width="2.4"/>
+<text x="140" y="90" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">C1_steps3</text>
+<line x1="106" y1="108" x2="132" y2="108" stroke="#B03A2E" stroke-width="2.4"/>
+<text x="140" y="112" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">T1_steps3</text>
+<line x1="106" y1="130" x2="132" y2="130" stroke="#117864" stroke-width="2.4"/>
+<text x="140" y="134" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R2full</text>
+<line x1="106" y1="152" x2="132" y2="152" stroke="#7D6608" stroke-width="2.4"/>
+<text x="140" y="156" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R2Cnn</text>
+<line x1="106" y1="174" x2="132" y2="174" stroke="#6C3483" stroke-width="2.4"/>
+<text x="140" y="178" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R3b_best</text>
+<line x1="106" y1="196" x2="132" y2="196" stroke="#2E4053" stroke-width="2.4"/>
+<text x="140" y="200" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R4b_best</text>
+</svg>

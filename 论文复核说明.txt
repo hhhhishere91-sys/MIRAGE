@@ -1,0 +1,5 @@
+请在解压后的根目录先执行 python MelodyLab/prepare.py 从原发布页获取江苏卷并生成样本。已下载的 ACFS-v261103-scores-jiangsu.zip 也可作为该命令的第一个参数。
+复核不需要重新训练。解压后在根目录使用 Python 3.11 与 NumPy，执行 python 工作底稿/study.py 可核对表 6。
+图 8 数据与非支配判定已存于论文插图/Fig8-Pareto.csv。重绘时先安装 resvg-py 并确保系统有微软雅黑字体，再执行 python 工作底稿/pareto.py。
+音频从 MIRAGE_v2/release/乐谱与音频/00-试听索引.txt 开始。桌面演示与论文的揭开顺序不同，数值请以 PDF 附录 C 标注的保存结果为准。
+T1 学习率为 0.005，策略微调 50 轮。核对 MIRAGE_v2/results/training_summary.csv 和 *_final.json。R2Pc 的内部标签 R2B 见 RUNS.md。

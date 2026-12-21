@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="540" viewBox="0 0 940 540">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470.0" y="34" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="20" font-weight="bold" fill="#172C3D">CNN-Diffusion-PPO 验证 R</text>
+<line x1="92" y1="464.00" x2="908" y2="464.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="468.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.476</text>
+<line x1="92" y1="385.20" x2="908" y2="385.20" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="389.20" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.477</text>
+<line x1="92" y1="306.40" x2="908" y2="306.40" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="310.40" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.478</text>
+<line x1="92" y1="227.60" x2="908" y2="227.60" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="231.60" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.480</text>
+<line x1="92" y1="148.80" x2="908" y2="148.80" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="152.80" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.481</text>
+<line x1="92" y1="70.00" x2="908" y2="70.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="74.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.482</text>
+<line x1="92.00" y1="70" x2="92.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="92.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">0</text>
+<line x1="228.00" y1="70" x2="228.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="228.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">8.33333</text>
+<line x1="364.00" y1="70" x2="364.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="364.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">16.6667</text>
+<line x1="500.00" y1="70" x2="500.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="500.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">25</text>
+<line x1="636.00" y1="70" x2="636.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="636.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">33.3333</text>
+<line x1="772.00" y1="70" x2="772.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="772.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">41.6667</text>
+<line x1="908.00" y1="70" x2="908.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="908.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">50</text>
+<line x1="92" y1="464" x2="908" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<line x1="92" y1="70" x2="92" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<text x="470.0" y="518" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">PPO iteration</text>
+<text x="22" y="270.0" text-anchor="middle" transform="rotate(-90 22 270.0)" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">validation R</text>
+<line x1="92" y1="347.76" x2="908" y2="347.76" stroke="#7F8C8D" stroke-width="1.2" stroke-dasharray="6 5"/>
+<polyline points="92.00,347.76 255.20,176.90 418.40,190.40 581.60,159.59 744.80,278.41 908.00,266.43" fill="none" stroke="#1B4F72" stroke-width="2.4"/>
+<circle cx="92.00" cy="347.76" r="3.2" fill="#1B4F72"/>
+<circle cx="255.20" cy="176.90" r="3.2" fill="#1B4F72"/>
+<circle cx="418.40" cy="190.40" r="3.2" fill="#1B4F72"/>
+<circle cx="581.60" cy="159.59" r="3.2" fill="#1B4F72"/>
+<circle cx="744.80" cy="278.41" r="3.2" fill="#1B4F72"/>
+<circle cx="908.00" cy="266.43" r="3.2" fill="#1B4F72"/>
+<rect x="100" y="72" width="260" height="34" fill="#ffffff" fill-opacity="0.88" stroke="#D5DDD8"/>
+<line x1="106" y1="86" x2="132" y2="86" stroke="#1B4F72" stroke-width="2.4"/>
+<text x="140" y="90" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R2Cnn CNN-PPO</text>
+</svg>

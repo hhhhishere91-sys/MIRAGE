@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="540" viewBox="0 0 940 540">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="470.0" y="34" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="20" font-weight="bold" fill="#172C3D">强化学习验证 R（冻结 T1 起点）</text>
+<line x1="92" y1="464.00" x2="908" y2="464.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="468.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.418</text>
+<line x1="92" y1="385.20" x2="908" y2="385.20" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="389.20" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.422</text>
+<line x1="92" y1="306.40" x2="908" y2="306.40" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="310.40" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.426</text>
+<line x1="92" y1="227.60" x2="908" y2="227.60" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="231.60" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.430</text>
+<line x1="92" y1="148.80" x2="908" y2="148.80" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="152.80" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.434</text>
+<line x1="92" y1="70.00" x2="908" y2="70.00" stroke="#E4EAED" stroke-width="1"/>
+<text x="84" y="74.00" text-anchor="end" font-family="Arial" font-size="11" fill="#526878">0.438</text>
+<line x1="92.00" y1="70" x2="92.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="92.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">0</text>
+<line x1="228.00" y1="70" x2="228.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="228.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">8.33333</text>
+<line x1="364.00" y1="70" x2="364.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="364.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">16.6667</text>
+<line x1="500.00" y1="70" x2="500.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="500.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">25</text>
+<line x1="636.00" y1="70" x2="636.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="636.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">33.3333</text>
+<line x1="772.00" y1="70" x2="772.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="772.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">41.6667</text>
+<line x1="908.00" y1="70" x2="908.00" y2="464" stroke="#F0F3F5" stroke-width="1"/>
+<text x="908.00" y="484" text-anchor="middle" font-family="Arial" font-size="11" fill="#526878">50</text>
+<line x1="92" y1="464" x2="908" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<line x1="92" y1="70" x2="92" y2="464" stroke="#172C3D" stroke-width="1.4"/>
+<text x="470.0" y="518" text-anchor="middle" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">PPO iteration</text>
+<text x="22" y="270.0" text-anchor="middle" transform="rotate(-90 22 270.0)" font-family="Microsoft YaHei,Arial" font-size="13" fill="#172C3D">validation R</text>
+<polyline points="92.00,231.16 255.20,254.73 418.40,254.44 581.60,173.28 744.80,146.93 908.00,117.67" fill="none" stroke="#1B4F72" stroke-width="2.4"/>
+<circle cx="92.00" cy="231.16" r="3.2" fill="#1B4F72"/>
+<circle cx="255.20" cy="254.73" r="3.2" fill="#1B4F72"/>
+<circle cx="418.40" cy="254.44" r="3.2" fill="#1B4F72"/>
+<circle cx="581.60" cy="173.28" r="3.2" fill="#1B4F72"/>
+<circle cx="744.80" cy="146.93" r="3.2" fill="#1B4F72"/>
+<circle cx="908.00" cy="117.67" r="3.2" fill="#1B4F72"/>
+<polyline points="92.00,170.03 255.20,156.39 418.40,161.97 581.60,136.07 744.80,105.04 908.00,119.98" fill="none" stroke="#B03A2E" stroke-width="2.4"/>
+<circle cx="92.00" cy="170.03" r="3.2" fill="#B03A2E"/>
+<circle cx="255.20" cy="156.39" r="3.2" fill="#B03A2E"/>
+<circle cx="418.40" cy="161.97" r="3.2" fill="#B03A2E"/>
+<circle cx="581.60" cy="136.07" r="3.2" fill="#B03A2E"/>
+<circle cx="744.80" cy="105.04" r="3.2" fill="#B03A2E"/>
+<circle cx="908.00" cy="119.98" r="3.2" fill="#B03A2E"/>
+<polyline points="92.00,167.64 255.20,177.09 418.40,151.53 581.60,161.24 744.80,132.61 908.00,130.81" fill="none" stroke="#117864" stroke-width="2.4"/>
+<circle cx="92.00" cy="167.64" r="3.2" fill="#117864"/>
+<circle cx="255.20" cy="177.09" r="3.2" fill="#117864"/>
+<circle cx="418.40" cy="151.53" r="3.2" fill="#117864"/>
+<circle cx="581.60" cy="161.24" r="3.2" fill="#117864"/>
+<circle cx="744.80" cy="132.61" r="3.2" fill="#117864"/>
+<circle cx="908.00" cy="130.81" r="3.2" fill="#117864"/>
+<polyline points="92.00,364.84 255.20,398.24 418.40,380.22 581.60,359.48 744.80,371.72 908.00,364.53" fill="none" stroke="#7D6608" stroke-width="2.4"/>
+<circle cx="92.00" cy="364.84" r="3.2" fill="#7D6608"/>
+<circle cx="255.20" cy="398.24" r="3.2" fill="#7D6608"/>
+<circle cx="418.40" cy="380.22" r="3.2" fill="#7D6608"/>
+<circle cx="581.60" cy="359.48" r="3.2" fill="#7D6608"/>
+<circle cx="744.80" cy="371.72" r="3.2" fill="#7D6608"/>
+<circle cx="908.00" cy="364.53" r="3.2" fill="#7D6608"/>
+<rect x="100" y="72" width="260" height="100" fill="#ffffff" fill-opacity="0.88" stroke="#D5DDD8"/>
+<line x1="106" y1="86" x2="132" y2="86" stroke="#1B4F72" stroke-width="2.4"/>
+<text x="140" y="90" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R1b 逐音</text>
+<line x1="106" y1="108" x2="132" y2="108" stroke="#B03A2E" stroke-width="2.4"/>
+<text x="140" y="112" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R2full 三音</text>
+<line x1="106" y1="130" x2="132" y2="130" stroke="#117864" stroke-width="2.4"/>
+<text x="140" y="134" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R3b 分层</text>
+<line x1="106" y1="152" x2="132" y2="152" stroke="#7D6608" stroke-width="2.4"/>
+<text x="140" y="156" font-family="Microsoft YaHei,Arial" font-size="11" fill="#172C3D">R4b 分块</text>
+</svg>

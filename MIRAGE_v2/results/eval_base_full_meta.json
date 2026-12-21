@@ -1,0 +1,94 @@
+{
+ "tag": "eval_base_full",
+ "scope": "full",
+ "models": [
+  "T1_one",
+  "T1_steps1",
+  "T1_steps3",
+  "C1_one",
+  "C1_steps3"
+ ],
+ "tasks": [
+  [
+   3,
+   false
+  ],
+  [
+   6,
+   false
+  ],
+  [
+   9,
+   false
+  ],
+  [
+   12,
+   false
+  ],
+  [
+   15,
+   false
+  ],
+  [
+   18,
+   false
+  ],
+  [
+   21,
+   false
+  ],
+  [
+   6,
+   true
+  ],
+  [
+   12,
+   true
+  ],
+  [
+   18,
+   true
+  ]
+ ],
+ "fields": [
+  "hit",
+  "total",
+  "err",
+  "right",
+  "edges",
+  "pairs",
+  "both_right",
+  "repeat",
+  "ref_repeat"
+ ],
+ "specs": {
+  "T1_one": {
+   "kind": "direct",
+   "path": "checkpoints/T1_seed2026_lr5e-3_best.pt",
+   "schedule": "one"
+  },
+  "T1_steps1": {
+   "kind": "direct",
+   "path": "checkpoints/T1_seed2026_lr5e-3_best.pt",
+   "schedule": "steps1"
+  },
+  "T1_steps3": {
+   "kind": "direct",
+   "path": "checkpoints/T1_seed2026_lr5e-3_best.pt",
+   "schedule": "steps3"
+  },
+  "C1_one": {
+   "kind": "direct",
+   "path": "checkpoints/C1_seed2026_best.pt",
+   "schedule": "one"
+  },
+  "C1_steps3": {
+   "kind": "direct",
+   "path": "checkpoints/C1_seed2026_best.pt",
+   "schedule": "steps3"
+  }
+ },
+ "seconds": 5.140028400001029,
+ "rows": 500,
+ "summary_rows": 50
+}

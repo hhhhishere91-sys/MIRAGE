@@ -1,0 +1,56 @@
+{
+  "C1": {
+    "schedule": "one",
+    "sha256": "478cccf86c25f7361dc1374525d3743330a2833b4d820538883e7d8e504b47d7",
+    "source": "checkpoints/C1_seed2026_best.pt",
+    "source_sha256": "c605d5dc82a8380e9398786ce789b488bbc915c921ee63ffa6969978146e2981"
+  },
+  "T1": {
+    "schedule": "steps3",
+    "sha256": "410dda06f0ef799e1ddcd5f7a204b9aacf75eb499412c85cfd2c12b2c69f8e23",
+    "source": "checkpoints/T1_seed2026_lr5e-3_best.pt",
+    "source_sha256": "63619dc2d50b2bcaa06ef64b1a54840622bf70fdb64afcdcf056f341b8e6a630"
+  },
+  "R1b": {
+    "schedule": "steps1",
+    "sha256": "bdfdde9ebc81f874c95db93d5a0bdff01f84692872637f76d5f5e3961da1ca8b",
+    "source": "checkpoints/R1b_seed2026_best.pt",
+    "source_sha256": "9b2a653e7462400988d23fb2d15a48265af598a00caaf21b5bd4290b55c57e35"
+  },
+  "R2full": {
+    "schedule": "steps3",
+    "sha256": "3505d138b454de853b153e77dbbe6037697377d36d6e8881bf6bdc08ff78a683",
+    "source": "checkpoints/R2full_seed2026_best.pt",
+    "source_sha256": "b2fc076da148ddc25188a78fb740e2c0f7ccaa82f41ab9047ef233d75b72d03b"
+  },
+  "R2A": {
+    "schedule": "steps3",
+    "sha256": "43cb1c7dbd92e1599c9f91da64acd45d967fd8faa59271b2972e7ecc14312ea8",
+    "source": "checkpoints/R2A_seed2026_best.pt",
+    "source_sha256": "a1189163470e2a7e60c84f2b24cea3829aa877976d9afa54c4de6f635e00a188"
+  },
+  "R2Pc": {
+    "schedule": "steps3",
+    "sha256": "9209e8c05f8341e33abd44cb7f8d699c89232bd7cf762c5815797d2242fe24b4",
+    "source": "checkpoints/R2Pc_seed2026_best.pt",
+    "source_sha256": "efa1df13378691585681dbf4160db55922f2e0905406836a1df3f0535ba388c4"
+  },
+  "R2Cnn": {
+    "schedule": "steps3",
+    "sha256": "1cee2408ee3981b0fe2e486b426a5c1ee150bdc793a992c4d2365d4bec95b87d",
+    "source": "checkpoints/R2Cnn_seed2026_best.pt",
+    "source_sha256": "e425eab0eed40d84ee8f7ff355ec9212af9ee26a1ed298b4c648645a277393a5"
+  },
+  "R3b": {
+    "schedule": "r3",
+    "sha256": "e457c1560ba2d822ccdb94691ebd19e00fe107233620e6e9c5650cff18c316c6",
+    "source": "checkpoints/R3b_seed2026_best.pt",
+    "source_sha256": "51e36f04126abb31c9d86dd8c60cb693a76a3628ac062ffd7becd07c57bcd75b"
+  },
+  "R4b": {
+    "schedule": "r4",
+    "sha256": "7f7977216a3756e793881dee4dc33cc1eaf6b7fe37fec185842c903e347afea6",
+    "source": "checkpoints/R4b_seed2026_best.pt",
+    "source_sha256": "a38fc1c045d2e888557d7c76bf76d4837da83ed0de31dfb7100625b5c5630c10"
+  }
+}
